@@ -1,4 +1,4 @@
-# ML-02-Clustering (ECG)
+# ML-02-Clustering ECG
 
 ECG Clustering เป็นโปรเจกต์ Python ที่ใช้ K-Means จัดกลุ่มการเต้นของหัวใจตามรูปร่างและจังหวะของคลื่น ECG ครอบคลุมการโหลดข้อมูล การตัดศูนย์ที่เติมท้ายสัญญาณ การสกัด feature การจัดกลุ่ม การวัดผล และการปรับพารามิเตอร์ ผลลัพธ์ถูกบันทึกเป็นไฟล์ `.csv` และแสดงเป็นกราฟ
 
@@ -6,7 +6,7 @@ ECG Clustering เป็นโปรเจกต์ Python ที่ใช้ K-
 
 | หัวข้อ | รายละเอียด |
 |---|---|
-| ชุดข้อมูล | [ECG Heartbeat Categorization Dataset (Kaggle)](https://www.kaggle.com/datasets/shayanfazeli/heartbeat) ใช้ไฟล์ `mitbih_train.csv` (ดัดแปลงจาก MIT-BIH Arrhythmia Database) |
+| ชุดข้อมูล | [ECG Heartbeat Categorization Dataset (Kaggle)](https://www.kaggle.com/datasets/quands/eeg-dataset) ใช้ไฟล์ `mitbih_train.csv` (ดัดแปลงจาก MIT-BIH Arrhythmia Database) |
 | จำนวนตัวอย่าง | 87,554 การเต้นของหัวใจ (single-lead) 1 แถวต่อ 1 การเต้น |
 | ความยาวสัญญาณ | 187 จุด sampling rate 125 Hz (ประมาณ 1.5 วินาที) เติมศูนย์ท้ายแถวให้ยาวเท่ากัน |
 | คลาส | N (0) ปกติ 72,471 · S (1) supraventricular ectopic 2,223 · V (2) ventricular ectopic 5,788 · F (3) fusion 641 · Q (4) ไม่ทราบชนิด 6,431 |
