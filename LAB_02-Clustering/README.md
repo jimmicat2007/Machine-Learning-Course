@@ -81,8 +81,6 @@ Baseline purity คือ purity ของโมเดลที่ทายว�
 
 ### 1. ชุดข้อมูล
 
-ดาวน์โหลดชุดข้อมูลจาก [Kaggle](https://www.kaggle.com/datasets/shayanfazeli/heartbeat) แล้ววางไฟล์นี้ไว้ (อีกสามไฟล์ไม่ได้ใช้):
-
 ```
 Dataset/mitbih_train.csv
 ```
@@ -108,8 +106,6 @@ py -3 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe k_cluster_run.py
 ```
-
-การรันทั้งหมดใช้เวลาประมาณ 2 นาที สามารถรันทีละขั้นได้ เช่น `python preprocess.py` แต่ขั้นที่ 3 เป็นต้นไปอ่านผลจากไฟล์ใน `results/` จึงต้องรันขั้นก่อนหน้าให้เสร็จก่อน
 
 ## สรุป
 
