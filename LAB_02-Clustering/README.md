@@ -18,8 +18,6 @@ ECG Clustering เป็นโปรเจกต์ Python ที่ใช้ K-
 | การเลือก k | Elbow method (inertia) + silhouette score, k = 2–10 (silhouette คำนวณจากการสุ่ม 5,000 การเต้น) |
 | Visualization | PCA ลดเหลือ 2 มิติ (PC1 + PC2 อธิบาย variance ได้ 57.5%) |
 
-> นิยามของ peak width และ late max เขียนไว้ในฟังก์ชัน `extract_features` ของไฟล์ `preprocess.py`
-
 ## โครงสร้างโปรเจกต์
 
 ```
