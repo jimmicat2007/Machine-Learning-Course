@@ -1,12 +1,10 @@
 # ML-02 Decision Tree (ECG)
 
-โปรเจกต์ Python ที่ใช้ Decision Tree จำแนกชนิดการเต้นของหัวใจ 5 คลาสจากสัญญาณ ECG โดยตรง ครอบคลุมการโหลดข้อมูล การแบ่ง train/test การฝึกโมเดล 2 แบบ (baseline และ balanced) การวัดผล และการวิเคราะห์ feature importance
-
 ## ชุดข้อมูลและการตั้งค่าการทดลอง
 
 | หัวข้อ | รายละเอียด |
 |---|---|
-| ชุดข้อมูล | [ECG Heartbeat Categorization Dataset (Kaggle)](https://www.kaggle.com/datasets/shayanfazeli/heartbeat) ใช้ไฟล์ `mitbih_train.csv` (ดัดแปลงจาก MIT-BIH Arrhythmia Database) |
+| ชุดข้อมูล | [ECG Heartbeat Categorization Dataset (Kaggle)](https://www.kaggle.com/datasets/shayanfazeli/heartbeat) ใช้ไฟล์ `mitbih_train.csv` |
 | จำนวนตัวอย่าง | 87,554 การเต้นของหัวใจ 1 แถวต่อ 1 การเต้น |
 | Features | สัญญาณดิบ 187 จุด (125 Hz) รวมศูนย์ที่เติมท้าย ไม่สกัด feature และไม่ scaling |
 | คลาส | N (0) ปกติ 72,471 · S (1) supraventricular ectopic 2,223 · V (2) ventricular ectopic 5,788 · F (3) fusion 641 · Q (4) ไม่ทราบชนิด 6,431 |
